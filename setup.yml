@@ -29,6 +29,7 @@
           - { name: ollama }
           - { name: openssl }
           - { name: pwgen }
+          - { name: teleport }
           - { name: telnet }
           - { name: tree }
           - { name: unar }
