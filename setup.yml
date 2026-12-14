@@ -23,6 +23,7 @@
           - { name: jq }
           - { name: libaacs }
           - { name: mas }
+          - { name: mole }
           - { name: mysql }
           - { name: mysql-client }
           - { name: neovim }
